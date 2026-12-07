@@ -206,7 +206,7 @@ It provides practical exposure to vulnerability assessment and helps develop an 
 
 ## PROJECT PREPARED BY
 
-# Muhammad Aqib 
+# Muhammad Tayyab
 
 **Nessus Essentials — Vulnerability Assessment Project**
 
